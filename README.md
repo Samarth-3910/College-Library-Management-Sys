@@ -27,6 +27,24 @@ A clean, modern full-stack College Library Management System built for core libr
 
 ---
 
+## Screenshots
+
+> Add your screenshots inside `docs/screenshots/` using the filenames below (or update the paths).
+
+### Home Page
+![Home Page](docs/screenshots/home.png)
+
+### Login Page
+![Login Page](docs/screenshots/login.png)
+
+### Student Page
+![Student Page](docs/screenshots/student.png)
+
+### Admin Page
+![Admin Page](docs/screenshots/admin.png)
+
+---
+
 ## Project Structure
 
 ```text
