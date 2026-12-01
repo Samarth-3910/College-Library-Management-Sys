@@ -1,0 +1,13 @@
+{
+  "name": "college-library-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Athenaeum - College Library Management System (Phase 1 MVP - 35% Completion)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build"
+  }
+}
